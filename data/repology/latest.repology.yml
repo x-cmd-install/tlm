@@ -50,3 +50,27 @@
     - yuri@freebsd.org
   categories:
     - misc
+- repo: vaur
+  srcname: tlm
+  binname: tlm
+  visiblename: tlm
+  version: "1.2"
+  origversion: 1.2-1
+  status: newest
+  summary: Local CLI Copilot, powered by Ollama.
+  maintainers:
+    - matth@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: tlm-bin
+  binname: tlm-bin
+  visiblename: tlm-bin
+  version: "1.2"
+  origversion: 1.2-2
+  status: newest
+  summary: Local CLI Copilot, powered by Ollama.
+  maintainers:
+    - icealtria@aur
+  licenses:
+    - Apache-2.0
